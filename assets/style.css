@@ -111,6 +111,8 @@ section h2 {
 .news li { display: grid; grid-template-columns: 82px 1fr; gap: 12px; padding: 6px 0; }
 .news .date { font-weight: 600; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 
+.legend { margin: -8px 0 6px; font-size: 14px; color: var(--text-muted); }
+
 /* publications: optional thumbnail column, added when a .thumb is present */
 .pub {
   display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px;
